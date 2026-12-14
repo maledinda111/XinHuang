@@ -58,4 +58,12 @@ h1{background-color: #595959;
 
 ul li a:hover{color: #000000;
               font-size: 25px}
-ul li a:active {background-color: white;}              
+ul li a:active {background-color: white;}    
+
+.project-image {
+    width: 400px;
+    max-width: 90%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
